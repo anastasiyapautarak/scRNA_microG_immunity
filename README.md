@@ -37,7 +37,7 @@ This study investigates how microgravity conditions affect the transcriptomic la
 .
 ├── 1_data_and_filtration.ipynb   # QC, normalization, PCA, cell type annotation
 ├── 2_umap_analisys.ipynb         # UMAP, clustering, batch effect, pseudobulk PCA
-├── 3_expression_analysis.ipynb   # DGE, GO, Jaccard, stress score, PAGA, LIANA
+├── 3_expression_analysis.ipynb   # DGE, GO, Jaccard
 ├── env_scRNA.yml                 # Conda environment specification
 ├── figures/                      # Output figures (PNG)
 └── README.md
@@ -146,7 +146,7 @@ Loads the annotated UMAP checkpoint and runs:
 - **Volcano plot** (Wilcoxon test, µG vs 1G, FDR < 0.05, |log2FC| > 1)
 - **DGE balance** (up/downregulated genes per cell type in µG)
 
-> ⚠️ Notebook 3 is computationally intensive. Recommended minimum: 32 GB RAM, 8 CPU cores.
+> Notebook 3 is computationally intensive. Recommended minimum: 32 GB RAM, 8 CPU cores.
 
 ---
 
@@ -163,8 +163,6 @@ Loads the annotated UMAP checkpoint and runs:
 | `figures/korelacja_stim.png` | Pseudobulk PCA correlation — stimulated |
 | `figures/korelacja_unstim.png` | Pseudobulk PCA correlation — unstimulated |
 | `figures/1_UMAP_stress_score.png` | UMAP coloured by cellular stress score |
-| `figures/1b_violin_stress_score.png` | Stress score per experimental condition |
-| `figures/2_PAGA_network.png` | PAGA connectivity graph |
 | `figures/3_UMAP_cell_types_paga.png` | UMAP with PAGA-initialized layout |
 | `figures/3_UMAP_pseudotime.png` | Diffusion pseudotime on UMAP |
 | `figures/4_Volcano_uG_vs_1G.png` | Volcano plot: µG vs 1G |
