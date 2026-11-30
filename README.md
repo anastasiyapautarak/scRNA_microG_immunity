@@ -163,7 +163,6 @@ Loads the annotated UMAP checkpoint and runs:
 | `figures/korelacja_stim.png` | Pseudobulk PCA correlation — stimulated |
 | `figures/korelacja_unstim.png` | Pseudobulk PCA correlation — unstimulated |
 | `figures/1_UMAP_stress_score.png` | UMAP coloured by cellular stress score |
-| `figures/3_UMAP_cell_types_paga.png` | UMAP with PAGA-initialized layout |
 | `figures/3_UMAP_pseudotime.png` | Diffusion pseudotime on UMAP |
 | `figures/4_Volcano_uG_vs_1G.png` | Volcano plot: µG vs 1G |
 | `figures/zmiennosc_komorek_jaccard.csv` | Jaccard variability scores per cell type |
